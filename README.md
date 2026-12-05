@@ -17,9 +17,11 @@
 2. `database.sqlite` — база данных Pitchfork Reviews (скачать с Kaggle).
    
 Установите необходимые библиотеки:
-   ```bash
-   pip install pandas numpy scikit-learn requests matplotlib seaborn plotly ipywidgets
 
-## Особенности работы с файлами
+```bash
+pip install pandas numpy scikit-learn requests matplotlib seaborn plotly ipywidgets
+```
+
+## Особенности работы с файлами:
 * Discogs (XML): При первом запуске скрипт скачивает дамп из интернета (~1 мин) и сохраняет результат в `discogs_raw.csv`. При повторных запусках данные берутся из этого файла.
 * Deezer (API): Скрипт делает запросы к API с паузами и сохраняет результаты в `deezer_raw.csv` порциями. При следующем запуске скачанные треки не будут запрашиваться заново.
